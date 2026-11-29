@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +7,8 @@
 
     <link rel="stylesheet" href="recipes.css">
 </head>
+
+
 <body>
     <header>
         <nav>
@@ -18,78 +19,185 @@
     </header>
 
     <main>
-        <img
-            src="../imgs/oatmeal-porridge.jpg"
-            alt="Oatmeal porridge with dark chocolate"
-            width="250"
-            height="250"
+        <div class="description-container">
+    <section>
+        <p>
+            A simple, quick and affordable oatmeal porridge
+            with cottage cheese and dark chocolate.
+        </p>
+    </section>
+
+    <img
+        src="../imgs/oatmeal-porridge.jpg"
+        alt="Oatmeal porridge with dark chocolate"
+        width="250"
+        height="250"
+    >
+        </div>
+
+        <section>
+    <h2>Ingredients</h2>
+
+    <h3>Required</h3>
+
+    <div class="portion-control">
+        <label for="portion-slider">Portion size:</label>
+
+        <input
+            type="range"
+            id="portion-slider"
+            min="100"
+            max="500"
+            value="100"
+            step="1"
         >
 
-        <section>
-            <h2>Description</h2>
-            <p>
-                A simple, quick and affordable oatmeal porridge
-                with cottage cheese and dark chocolate.
-            </p>
-        </section>
+        <span id="portion-value">100%</span>
+    </div>
 
-        <section>
-            <h2>Ingredients</h2>
+    <table class="ingredients-table">
+        <thead>
+            <tr>
+    <th>Ingredient</th>
+    <th>Quantity</th>
+    <th>Price (CZK)</th>
+    <th>kcal</th>
+    <th>Protein</th>
+    <th>Fat</th>
+    <th>Carbs</th>
+    <th>Sugars</th>
+    <th>Fibre</th>
+    <th>Salt</th>
+</tr>
+        </thead>
 
-            <h3>Required</h3>
-            <ul>
-                <li>30 g oats</li>
-                <li>165 ml fresh milk</li>
-                <li>
-                    1 square (12.5 g) of dark chocolate (70% cocoa or more).
-                    Tip: Keep the chocolate square whole; do not break it apart.
-                </li>
-                <li>38 g cottage cheese (curd-style)</li>
-                <p> 60g Murazene veci s </p>
-            <p>ZKUSIT PRIDAVAT ORISKY</p>
-            </ul>
+        <tbody>
+            <tr>
+                <td>Oats</td>
+                <td>
+                    <span class="quantity" data-base="30">30</span> g
+                </td>
+                <td>
+                    <span class="price" data-base="0.6">0.60</span>
+                </td>
+                <td>
+                    <span class="kcal" data-base="111.6">111.6</span>
+                </td>
+                <td><span class="protein" data-base="4.2">4.2</span></td>
+                <td><span class="fat" data-base="1.71">1.71</span></td>
+                <td><span class="carbs" data-base="18.6">18.6</span></td>
+                <td><span class="sugars" data-base="0.021">0.021</span></td>
+                <td><span class="fibre" data-base="4.2">4.2</span></td>
+                <td><span class="salt" data-base="0">0</span></td>
+            </tr>
 
-            <p>
-                If you weigh all your ingredients, you can avoid food waste.
-            </p>
+            <tr>
+                <td>Fresh milk 3.5%</td>
+                <td>
+                    <span class="quantity" data-base="165">165</span> ml
+                </td>
+                <td>
+                    <span class="price" data-base="3.3">3.45</span>
+                </td>
+                <td>
+                    <span class="kcal" data-base="102.3">102.3</span>
+                </td>
+                <td><span class="protein" data-base="0">0</span></td>
+                <td><span class="fat" data-base="0">0</span></td>
+                <td><span class="carbs" data-base="0">0</span></td>
+                <td><span class="sugars" data-base="0">0</span></td>
+                <td><span class="fibre" data-base="0">0</span></td>
+                <td><span class="salt" data-base="0">0</span></td>
+            </tr>
 
-            <h3>Optional</h3>
-            <ul>
-                <li>Nuts, fresh fruit or frozen fruit, according to your taste.</li>
-            </ul>
-        </section>
+            <tr>
+                <td>Dark chocolate 85%</td>
+                <td>
+                    <span class="quantity" data-base="12.5">12.5</span> g
+                </td>
+                <td>
+                    <span class="price" data-base="6">6.00</span>
+                </td>
+                <td>
+                    <span class="kcal" data-base="69.25">69.25</span>
+                </td>
+                <td><span class="protein" data-base="0">0</span></td>
+                <td><span class="fat" data-base="0">0</span></td>
+                <td><span class="carbs" data-base="0">0</span></td>
+                <td><span class="sugars" data-base="0">0</span></td>
+                <td><span class="fibre" data-base="0">0</span></td>
+                <td><span class="salt" data-base="0">0</span></td>
+            </tr>
 
-        <section>
-            <h2>Steps</h2>
-            <ol>
-                <li>
-                    Put the milk and oats into a small saucepan.
-                    Stir, place over low heat, add a pinch of salt
-                    and cook until the milk is almost boiling.
-                </li>
-                <li>
-                    Remove the saucepan from the heat.
-                    Place the porridge on a plate with the cottage cheese,
-                    add the dark chocolate and any additional toppings
-                    you like.
-                </li>
-            </ol>
+            <tr>
+                <td>Cottage cheese</td>
+                <td>
+                    <span class="quantity" data-base="38">38</span> g
+                </td>
+                <td>
+                    <span class="price" data-base="5">5.00</span>
+                </td>
+                <td>
+                    <span class="kcal" data-base="39.14">39.14</span>
+                </td>
+                <td><span class="protein" data-base="0">0</span></td>
+                <td><span class="fat" data-base="0">0</span></td>
+                <td><span class="carbs" data-base="0">0</span></td>
+                <td><span class="sugars" data-base="0">0</span></td>
+                <td><span class="fibre" data-base="0">0</span></td>
+                <td><span class="salt" data-base="0">0</span></td>
+            </tr>
 
-            <p>Enjoy your meal!</p>
-        </section>
+            <tr>
+                <td>Murazene veci s</td>
+                <td>
+                    <span class="quantity" data-base="50">50</span> g
+                </td>
+                <td>
+                    <span class="price" data-base="7.2">7.20</span>
+                </td>
+                <td>
+                    <span class="kcal" data-base="28.2">28.2</span>
+                </td>
+                <td><span class="protein" data-base="0">0</span></td>
+                <td><span class="fat" data-base="0">0</span></td>
+                <td><span class="carbs" data-base="0">0</span></td>
+                <td><span class="sugars" data-base="0">0</span></td>
+                <td><span class="fibre" data-base="0">0</span></td>
+                <td><span class="salt" data-base="0">0</span></td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+    <tr>
+        <th>Total</th>
+        <th></th>
+        <th><span id="total-price">22.10</span> CZK</th>
+        <th><span id="total-kcal">350.49</span></th>
+        <th><span id="total-protein">0</span></th>
+        <th><span id="total-fat">0</span></th>
+        <th><span id="total-carbs">0</span></th>
+        <th><span id="total-sugars">0</span></th>
+        <th><span id="total-fibre">0</span></th>
+        <th><span id="total-salt">0</span></th>
+    </tr>
+</tfoot>
+    </table>
+
+    <p>If you weigh all your ingredients, you can avoid food waste.</p>
+
+    <h3>Optional</h3>
+
+    <ul>
+        <li>Nuts, fresh fruit or frozen fruit, according to your taste.</li>
+    </ul>
+</section>
+
 
         <section>
             <h2>Score</h2>
 
             
-
-            <p>Fresh milk 3,5% (165 ml): 20 × 0.165 = 3.3 CZK / 62*1.65=102.3kcal</p>
-            <p>Dark chocolate 85% (12.5 g): 60 / 10 = 6 CZK / 554/8=69.25kcal</p>
-            <p>Oats (30 g): 20 × 0.03 = 0.6 CZK / 372*0.3=111.6kcal</p>
-            <p>Cottage cheese (38 g): 30 / 6 = 5 CZK / 103*0.38=39.14 kcal</p>
-            <p>Murazene veci s (60 g): 120*0.06=7.2CZK / 47*0.6=28.2 kcal</p>
-            <p>ZKUSIT PRIDAVAT ORISKY ale yjistit zda muze se ten stejny typ orisku jist porad</p>
-            <p><strong>Total: ??? CZK, ??? kcal kcal </strong></p>
 
             <div class="score-row">
                 <span class="score-label">Price per portion in eur</span>
@@ -124,6 +232,33 @@
                 </div>
             </div>
         </section>
+
+        <section>
+            <h2>Steps</h2>
+            <ol>
+                <li>
+                    Put the milk and oats into a small saucepan.
+                    Stir, place over low heat, add a pinch of salt
+                    and cook until the milk is almost boiling.
+                </li>
+                <li>
+                    Remove the saucepan from the heat.
+                    Place the porridge on a plate with the cottage cheese,
+                    add the dark chocolate and any additional toppings
+                    you like.
+                </li>
+
+                Tip: Keep the chocolate square whole; do not break it apart.
+            </ol>
+
+            <p>Enjoy your meal!</p>
+        </section>
+
     </main>
+
+
+    <script src="../recipe.js"></script>
+
+
 </body>
 </html>
