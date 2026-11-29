@@ -17,6 +17,7 @@ body {
   margin: 20px auto;
   padding: 20px;
   border: 3px ridge #808080;
+  box-sizing: border-box;
 }
 
 /* =================================
@@ -110,10 +111,18 @@ header {
    INGREDIENTS TABLE
 ================================= */
 
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
 .ingredients-table {
   width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
   border-collapse: collapse;
   margin: 20px 0;
+  box-sizing: border-box;
 }
 
 .ingredients-table th,
@@ -121,6 +130,8 @@ header {
   border: 1px solid #808080;
   padding: 8px;
   text-align: left;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 .ingredients-table th {
@@ -204,21 +215,6 @@ header {
   z-index: 1;
 }
 
-
-
-
-.table-container {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-}
-
-.ingredients-table {
-    width: max-content;
-    max-width: 100%;
-    margin: 20px auto;
-    border-collapse: collapse;
-}
 /* =================================
    MOBILE
 ================================= */
@@ -334,4 +330,3 @@ header {
     print-color-adjust: exact;
   }
 }
-
