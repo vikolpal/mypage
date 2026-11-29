@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +8,6 @@
 
     <link rel="stylesheet" href="recipes.css">
 </head>
-
 
 <body>
     <header>
@@ -20,184 +20,173 @@
 
     <main>
         <div class="description-container">
-    <section>
-        <p>
-            A simple, quick and affordable oatmeal porridge
-            with cottage cheese and dark chocolate.
-        </p>
-    </section>
+            <section>
+                <p>
+                    A simple, quick and affordable oatmeal porridge
+                    with cottage cheese and dark chocolate.
+                </p>
+            </section>
 
-    <img
-        src="../imgs/oatmeal-porridge.jpg"
-        alt="Oatmeal porridge with dark chocolate"
-        width="250"
-        height="250"
-    >
+            <img
+                src="../imgs/oatmeal-porridge.jpg"
+                alt="Oatmeal porridge with dark chocolate"
+                width="250"
+                height="250"
+            >
         </div>
 
         <section>
-    <h2>Ingredients</h2>
+            <h2>Ingredients</h2>
 
-    <h3>Required</h3>
+            <h3>Required</h3>
 
-    <div class="portion-control">
-        <label for="portion-slider">Portion size:</label>
+            <div class="portion-control">
+                <label for="portion-slider">Portion size:</label>
 
-        <input
-            type="range"
-            id="portion-slider"
-            min="100"
-            max="500"
-            value="100"
-            step="1"
-        >
+                <input
+                    type="range"
+                    id="portion-slider"
+                    min="100"
+                    max="500"
+                    value="100"
+                    step="1"
+                >
 
-        <span id="portion-value">100%</span>
-    </div>
+                <span id="portion-value">100%</span>
+            </div>
 
-    <table class="ingredients-table">
-        <thead>
-            <tr>
-    <th>Ingredient</th>
-    <th>Quantity</th>
-    <th>Price (CZK)</th>
-    <th>kcal</th>
-    <th>Protein</th>
-    <th>Fat</th>
-    <th>Carbs</th>
-    <th>Sugars</th>
-    <th>Fibre</th>
-    <th>Salt</th>
-</tr>
-        </thead>
+            <div class="table-container">
+                <table class="ingredients-table">
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Quantity</th>
+                            <th>Price (CZK)</th>
+                            <th>kcal</th>
+                            <th>Protein</th>
+                            <th>Fat</th>
+                            <th>Carbs</th>
+                            <th>Sugars</th>
+                            <th>Fibre</th>
+                            <th>Salt</th>
+                        </tr>
+                    </thead>
 
-        <tbody>
-            <tr>
-                <td>Oats</td>
-                <td>
-                    <span class="quantity" data-base="30">30</span> g
-                </td>
-                <td>
-                    <span class="price" data-base="0.6">0.60</span>
-                </td>
-                <td>
-                    <span class="kcal" data-base="111.6">111.6</span>
-                </td>
-                <td><span class="protein" data-base="4.2">4.2</span></td>
-                <td><span class="fat" data-base="1.71">1.71</span></td>
-                <td><span class="carbs" data-base="18.6">18.6</span></td>
-                <td><span class="sugars" data-base="0.021">0.021</span></td>
-                <td><span class="fibre" data-base="4.2">4.2</span></td>
-                <td><span class="salt" data-base="0">0</span></td>
-            </tr>
+                    <tbody>
+                        <tr>
+                            <td>Oats</td>
+                            <td>
+                                <span class="quantity" data-base="30">30</span> g
+                            </td>
+                            <td>
+                                <span class="price" data-base="0.6">0.60</span>
+                            </td>
+                            <td>
+                                <span class="kcal" data-base="111.6">111.6</span>
+                            </td>
+                            <td><span class="protein" data-base="4.2">4.2</span></td>
+                            <td><span class="fat" data-base="1.71">1.71</span></td>
+                            <td><span class="carbs" data-base="18.6">18.6</span></td>
+                            <td><span class="sugars" data-base="0.021">0.021</span></td>
+                            <td><span class="fibre" data-base="4.2">4.2</span></td>
+                            <td><span class="salt" data-base="0">0</span></td>
+                        </tr>
 
-            <tr>
-                <td>Fresh milk 3.5%</td>
-                <td>
-                    <span class="quantity" data-base="165">165</span> ml
-                </td>
-                <td>
-                    <span class="price" data-base="3.3">3.45</span>
-                </td>
-                <td>
-                    <span class="kcal" data-base="102.3">102.3</span>
-                </td>
-                <td><span class="protein" data-base="0">0</span></td>
-                <td><span class="fat" data-base="0">0</span></td>
-                <td><span class="carbs" data-base="0">0</span></td>
-                <td><span class="sugars" data-base="0">0</span></td>
-                <td><span class="fibre" data-base="0">0</span></td>
-                <td><span class="salt" data-base="0">0</span></td>
-            </tr>
+                        <tr>
+                            <td>Fresh milk 3.5%</td>
+                            <td>
+                                <span class="quantity" data-base="165">165</span> ml
+                            </td>
+                            <td>
+                                <span class="price" data-base="3.3">3.45</span>
+                            </td>
+                            <td>
+                                <span class="kcal" data-base="102.3">102.3</span>
+                            </td>
+                            <td><span class="protein" data-base="5.28">5.28</span></td>
+                            <td><span class="fat" data-base="5.78">5.78</span></td>
+                            <td><span class="carbs" data-base="7.59">7.59</span></td>
+                            <td><span class="sugars" data-base="7.59">7.59</span></td>
+                            <td><span class="fibre" data-base="0">0</span></td>
+                            <td><span class="salt" data-base="0.165">0.165</span></td>
+                        </tr>
 
-            <tr>
-                <td>Dark chocolate 85%</td>
-                <td>
-                    <span class="quantity" data-base="12.5">12.5</span> g
-                </td>
-                <td>
-                    <span class="price" data-base="6">6.00</span>
-                </td>
-                <td>
-                    <span class="kcal" data-base="69.25">69.25</span>
-                </td>
-                <td><span class="protein" data-base="0">0</span></td>
-                <td><span class="fat" data-base="0">0</span></td>
-                <td><span class="carbs" data-base="0">0</span></td>
-                <td><span class="sugars" data-base="0">0</span></td>
-                <td><span class="fibre" data-base="0">0</span></td>
-                <td><span class="salt" data-base="0">0</span></td>
-            </tr>
+                        <tr>
+                            <td>Dark chocolate 85%</td>
+                            <td>
+                                <span class="quantity" data-base="12.5">12.5</span> g
+                            </td>
+                            <td>
+                                <span class="price" data-base="6">6.00</span>
+                            </td>
+                            <td>
+                                <span class="kcal" data-base="69.25">69.25</span>
+                            </td>
+                            <td><span class="protein" data-base="1.4">1.4</span></td>
+                            <td><span class="fat" data-base="5.5">5.5</span></td>
+                            <td><span class="carbs" data-base="2.5">2.5</span></td>
+                            <td><span class="sugars" data-base="1.6">1.6</span></td>
+                            <td><span class="fibre" data-base="1.9">1.9</span></td>
+                            <td><span class="salt" data-base="0">0</span></td>
+                        </tr>
 
-            <tr>
-                <td>Cottage cheese</td>
-                <td>
-                    <span class="quantity" data-base="38">38</span> g
-                </td>
-                <td>
-                    <span class="price" data-base="5">5.00</span>
-                </td>
-                <td>
-                    <span class="kcal" data-base="39.14">39.14</span>
-                </td>
-                <td><span class="protein" data-base="0">0</span></td>
-                <td><span class="fat" data-base="0">0</span></td>
-                <td><span class="carbs" data-base="0">0</span></td>
-                <td><span class="sugars" data-base="0">0</span></td>
-                <td><span class="fibre" data-base="0">0</span></td>
-                <td><span class="salt" data-base="0">0</span></td>
-            </tr>
+                        <tr>
+                            <td>Cottage cheese</td>
+                            <td>
+                                <span class="quantity" data-base="38">38</span> g
+                            </td>
+                            <td>
+                                <span class="price" data-base="5">5.00</span>
+                            </td>
+                            <td>
+                                <span class="kcal" data-base="39.14">39.14</span>
+                            </td>
+                            <td><span class="protein" data-base="6.46">6.46</span></td>
+                            <td><span class="fat" data-base="0.76">0.76</span></td>
+                            <td><span class="carbs" data-base="1.52">1.52</span></td>
+                            <td><span class="sugars" data-base="0.76">0.76</span></td>
+                            <td><span class="fibre" data-base="0">0</span></td>
+                            <td><span class="salt" data-base="0.03">0.03</span></td>
+                        </tr>
 
-            <tr>
-                <td>Murazene veci s</td>
-                <td>
-                    <span class="quantity" data-base="50">50</span> g
-                </td>
-                <td>
-                    <span class="price" data-base="7.2">7.20</span>
-                </td>
-                <td>
-                    <span class="kcal" data-base="28.2">28.2</span>
-                </td>
-                <td><span class="protein" data-base="0">0</span></td>
-                <td><span class="fat" data-base="0">0</span></td>
-                <td><span class="carbs" data-base="0">0</span></td>
-                <td><span class="sugars" data-base="0">0</span></td>
-                <td><span class="fibre" data-base="0">0</span></td>
-                <td><span class="salt" data-base="0">0</span></td>
-            </tr>
-        </tbody>
+                        <tr>
+                            <td>Murazene veci s</td>
+                            <td>
+                                <span class="quantity" data-base="50">50</span> g
+                            </td>
+                            <td>
+                                <span class="price" data-base="7.2">7.20</span>
+                            </td>
+                            <td>
+                                <span class="kcal" data-base="28.2">28.2</span>
+                            </td>
+                            <td><span class="protein" data-base="0">0</span></td>
+                            <td><span class="fat" data-base="0">0</span></td>
+                            <td><span class="carbs" data-base="0">0</span></td>
+                            <td><span class="sugars" data-base="0">0</span></td>
+                            <td><span class="fibre" data-base="0">0</span></td>
+                            <td><span class="salt" data-base="0">0</span></td>
+                        </tr>
+                    </tbody>
 
-        <tfoot>
-    <tr>
-        <th>Total</th>
-        <th></th>
-        <th><span id="total-price">22.10</span> CZK</th>
-        <th><span id="total-kcal">350.49</span></th>
-        <th><span id="total-protein">0</span></th>
-        <th><span id="total-fat">0</span></th>
-        <th><span id="total-carbs">0</span></th>
-        <th><span id="total-sugars">0</span></th>
-        <th><span id="total-fibre">0</span></th>
-        <th><span id="total-salt">0</span></th>
-    </tr>
-</tfoot>
-    </table>
+                    <tfoot>
+                        <tr>
+                            <th>Total</th>
+                            <th></th>
+                            <th><span id="total-price">22.10</span> CZK</th>
+                            <th><span id="total-kcal">350.49</span></th>
+                            <th><span id="total-protein">0</span></th>
+                            <th><span id="total-fat">0</span></th>
+                            <th><span id="total-carbs">0</span></th>
+                            <th><span id="total-sugars">0</span></th>
+                            <th><span id="total-fibre">0</span></th>
+                            <th><span id="total-salt">0</span></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
 
-    <p>If you weigh all your ingredients, you can avoid food waste.</p>
-
-    <h3>Optional</h3>
-
-    <ul>
-        <li>Nuts, fresh fruit or frozen fruit, according to your taste.</li>
-    </ul>
-</section>
-
-
-        <section>
-            <h2>Score</h2>
-
-            
+            <h3>Score</h3>
 
             <div class="score-row">
                 <span class="score-label">Price per portion in eur</span>
@@ -253,12 +242,8 @@
 
             <p>Enjoy your meal!</p>
         </section>
-
     </main>
 
-
     <script src="../recipe.js"></script>
-
-
 </body>
 </html>

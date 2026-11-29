@@ -136,7 +136,7 @@ header {
 }
 
 /* =================================
-   SCORE – NUTRI-SCORE STYLE
+   SCORE – ROW LAYOUT
 ================================= */
 
 .score-row {
@@ -148,7 +148,7 @@ header {
 }
 
 .score-label {
-  width: 70px;
+  width: 180px;
   font-weight: bold;
 }
 
@@ -204,6 +204,13 @@ header {
   z-index: 1;
 }
 
+
+.table-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
 /* =================================
    MOBILE
 ================================= */
@@ -220,6 +227,14 @@ header {
 
   .description-container img {
     width: 180px;
+  }
+
+  .score-row {
+    gap: 8px;
+  }
+
+  .score-label {
+    width: 100%;
   }
 }
 
@@ -311,3 +326,4 @@ header {
     print-color-adjust: exact;
   }
 }
+
