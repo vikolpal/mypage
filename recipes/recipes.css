@@ -1,7 +1,10 @@
-
 /* =================================
    GENERAL STYLE – OLD SCHOOL LOOK
 ================================= */
+
+* {
+  box-sizing: border-box;
+}
 
 html {
   background: #c0c0c0;
@@ -13,11 +16,11 @@ body {
   line-height: 1.4;
   color: #000;
   background: #fff;
-  max-width: 650px;
+  width: 100%;
+  max-width: 794px;
   margin: 20px auto;
   padding: 20px;
   border: 3px ridge #808080;
-  box-sizing: border-box;
 }
 
 /* =================================
@@ -74,15 +77,15 @@ header {
 
 .description-container {
   display: flex;
-  justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
-  margin-top: 40px;
+  margin-top: 20px;
 }
 
 .description-container section {
   flex: 1;
   margin: 0;
+  min-width: 0;
 }
 
 .description-container img {
@@ -93,75 +96,33 @@ header {
 }
 
 /* =================================
-   PORTION SLIDER
+   SCORE – HORIZONTAL LAYOUT
 ================================= */
 
-.portion-control {
+.score-container {
   display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 20px;
-}
-
-#portion-slider {
-  flex: 1;
-}
-
-/* =================================
-   INGREDIENTS TABLE
-================================= */
-
-.table-container {
-  width: 100%;
-  overflow-x: auto;
-}
-
-.ingredients-table {
-  width: 100%;
-  max-width: 100%;
-  table-layout: fixed;
-  border-collapse: collapse;
-  margin: 20px 0;
-  box-sizing: border-box;
-}
-
-.ingredients-table th,
-.ingredients-table td {
-  border: 1px solid #808080;
-  padding: 8px;
-  text-align: left;
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-}
-
-.ingredients-table th {
-  background: #e0e0e0;
-}
-
-.ingredients-table tfoot {
-  border-top: 2px solid #000;
-}
-
-.ingredients-table tfoot th {
-  background: #c0c0c0;
-}
-
-/* =================================
-   SCORE – ROW LAYOUT
-================================= */
-
-.score-row {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 12px;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 18px;
   flex-wrap: wrap;
 }
 
-.score-label {
-  width: 180px;
-  font-weight: bold;
+.score-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  margin: 0;
 }
+
+.score-label {
+  font-weight: bold;
+  width: auto;
+}
+
+/* =================================
+   SCORE SCALE
+================================= */
 
 .nutri-score {
   display: inline-flex;
@@ -170,13 +131,14 @@ header {
 }
 
 .nutri-score span {
-  width: 30px;
-  height: 30px;
+  width: 24px;
+  height: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
+  font-size: 0.75em;
   color: #fff;
   opacity: 0.4;
 }
@@ -207,12 +169,66 @@ header {
 
 .nutri-score span.active {
   opacity: 1;
-  width: 42px;
-  height: 42px;
-  font-size: 1.4em;
+  width: 32px;
+  height: 32px;
+  font-size: 1em;
   outline: 2px solid #000;
   position: relative;
   z-index: 1;
+}
+
+/* =================================
+   PORTION SLIDER
+================================= */
+
+.portion-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+#portion-slider {
+  flex: 1;
+  min-width: 0;
+}
+
+/* =================================
+   INGREDIENTS TABLE
+================================= */
+
+.table-container {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.ingredients-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  table-layout: auto;
+}
+
+.ingredients-table th,
+.ingredients-table td {
+  border: 1px solid #808080;
+  padding: 4px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.ingredients-table th {
+  background: #e0e0e0;
+}
+
+.ingredients-table tfoot {
+  border-top: 2px solid #000;
+}
+
+.ingredients-table tfoot th {
+  background: #c0c0c0;
 }
 
 /* =================================
@@ -233,12 +249,30 @@ header {
     width: 180px;
   }
 
+  .score-container {
+    gap: 10px;
+  }
+
   .score-row {
+    gap: 4px;
+  }
+
+  .nutri-score span {
+    width: 20px;
+    height: 20px;
+  }
+
+  .nutri-score span.active {
+    width: 26px;
+    height: 26px;
+  }
+
+  .portion-control {
     gap: 8px;
   }
 
-  .score-label {
-    width: 100%;
+  .table-container {
+    overflow-x: auto;
   }
 }
 
@@ -264,7 +298,7 @@ header {
   }
 
   body {
-    width: auto;
+    width: 100%;
     max-width: none;
     margin: 0;
     padding: 0;
@@ -272,8 +306,6 @@ header {
     font-size: 12pt;
     line-height: 1.35;
     color: #000;
-    orphans: 3;
-    widows: 3;
   }
 
   nav {

@@ -5,6 +5,7 @@ const quantities = document.querySelectorAll(".quantity");
 const prices = document.querySelectorAll(".price");
 const calories = document.querySelectorAll(".kcal");
 
+const totalGrams = document.querySelector("#total-grams");
 const totalPrice = document.querySelector("#total-price");
 const totalKcal = document.querySelector("#total-kcal");
 
@@ -28,6 +29,7 @@ portionSlider.addEventListener("input", function () {
 
     portionValue.textContent = `${percentage}%`;
 
+    let gramsSum = 0;
     let priceSum = 0;
     let kcalSum = 0;
     let proteinSum = 0;
@@ -42,6 +44,8 @@ portionSlider.addEventListener("input", function () {
         const newQuantity = baseQuantity * multiplier;
 
         ingredient.textContent = Number(newQuantity.toFixed(2));
+
+        gramsSum += newQuantity;
     });
 
     prices.forEach(function (ingredient) {
@@ -116,6 +120,7 @@ portionSlider.addEventListener("input", function () {
         saltSum += newSalt;
     });
 
+    totalGrams.textContent = gramsSum.toFixed(1);
     totalPrice.textContent = priceSum.toFixed(2);
     totalKcal.textContent = kcalSum.toFixed(2);
 
@@ -126,3 +131,5 @@ portionSlider.addEventListener("input", function () {
     totalFibre.textContent = fibreSum.toFixed(2);
     totalSalt.textContent = saltSum.toFixed(2);
 });
+
+portionSlider.dispatchEvent(new Event("input"));
