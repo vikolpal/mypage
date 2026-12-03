@@ -1,0 +1,132 @@
+
+/* =================================
+   GENERAL STYLE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: #c0c0c0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #000;
+    background: #fff;
+    width: 100%;
+    max-width: 794px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 3px ridge #808080;
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+h1 {
+    text-align: center;
+    color: #000080;
+    font-size: 2.2em;
+    margin-top: 10px;
+}
+
+h2 {
+    color: #000080;
+    border-bottom: 1px solid #000;
+    margin-top: 28px;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a:link {
+    color: #0000ee;
+}
+
+a:visited {
+    color: #551a8b;
+}
+
+a:hover {
+    color: #ff0000;
+}
+
+/* =================================
+   HEADER & NAVIGATION
+================================= */
+
+header {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    margin: 0 5px;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+main {
+    width: 100%;
+}
+
+section {
+    margin-top: 25px;
+}
+
+p {
+    margin: 16px 0;
+}
+
+/* =================================
+   ELSEWHERE LIST
+================================= */
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 12px 0;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    border-top: 1px solid #808080;
+    margin-top: 35px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 690px) {
+    body {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}

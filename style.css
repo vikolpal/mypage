@@ -1,3 +1,4 @@
+
 /* =================================
    GENERAL STYLE – OLD SCHOOL LOOK
 ================================= */
@@ -79,6 +80,24 @@ nav a {
 }
 
 /* =================================
+   SIDE NAVIGATION — ALL PAGES
+================================= */
+
+.side-nav {
+    position: fixed;
+    top: 180px;
+    left: calc(50% + 410px);
+    width: 180px;
+    text-align: left;
+    margin: 0;
+}
+
+.side-nav a {
+    display: block;
+    margin: 12px 0;
+}
+
+/* =================================
    MAIN CONTENT
 ================================= */
 
@@ -116,6 +135,24 @@ footer {
     padding-top: 10px;
     text-align: center;
     font-size: 0.9em;
+}
+
+/* =================================
+   TABLET — NORMAL NAVIGATION
+================================= */
+
+@media (max-width: 1150px) {
+    .side-nav {
+        position: static;
+        width: auto;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .side-nav a {
+        display: inline-block;
+        margin: 5px;
+    }
 }
 
 /* =================================

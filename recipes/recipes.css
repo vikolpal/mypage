@@ -1,3 +1,4 @@
+
 /* =================================
    GENERAL STYLE – OLD SCHOOL LOOK
 ================================= */
@@ -232,8 +233,40 @@ header {
 }
 
 /* =================================
+   SIDE NAVIGATION
+================================= */
+
+.side-nav {
+  position: fixed;
+  top: 180px;
+  left: calc(50% + 410px);
+  width: 180px;
+  text-align: left;
+  margin: 0;
+}
+
+.side-nav a {
+  display: block;
+  margin: 12px 0;
+}
+
+/* =================================
    MOBILE
 ================================= */
+
+@media (max-width: 1150px) {
+  .side-nav {
+    position: static;
+    width: auto;
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .side-nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
 
 @media (max-width: 690px) {
   body {

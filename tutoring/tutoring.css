@@ -1,0 +1,87 @@
+
+/* =================================
+   SUBJECT DROPDOWNS
+================================= */
+
+.tutoring-page section:first-of-type ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0;
+    align-items: start;
+}
+
+.tutoring-page section:first-of-type li {
+    list-style: none;
+    border: 1px solid #808080;
+    padding: 10px;
+    margin: 0;
+    background: #f0f0f0;
+}
+
+.tutoring-page section:first-of-type li h3 {
+    margin: 0;
+    cursor: pointer;
+}
+
+.tutoring-page section:first-of-type li h3:hover {
+    color: #0000ee;
+}
+
+.tutoring-page section:first-of-type li p {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #808080;
+}
+
+
+/* =================================
+   TESTIMONIALS
+================================= */
+
+.tutoring-page .testimonials {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0;
+    align-items: stretch;
+}
+
+.tutoring-page .testimonials li {
+    list-style: none;
+    border: 1px solid #808080;
+    padding: 15px;
+    margin: 0;
+    background: #f0f0f0;
+}
+
+.tutoring-page .testimonials h3 {
+    margin: 0;
+}
+
+.tutoring-page .testimonial-content {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #808080;
+}
+
+.tutoring-page .t-subject {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.tutoring-page .t-stars {
+    color: #800000;
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 690px) {
+    .tutoring-page section:first-of-type ul,
+    .tutoring-page .testimonials {
+        grid-template-columns: 1fr;
+    }
+}
