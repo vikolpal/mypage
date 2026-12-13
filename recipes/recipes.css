@@ -67,9 +67,7 @@ a:hover {
 ================================= */
 
 header {
-  display: flex;
-  align-items: center;
-  position: relative;
+  text-align: center;
 }
 
 /* =================================
@@ -105,7 +103,7 @@ header {
   flex-direction: row;
   align-items: flex-start;
   gap: 18px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap; /* price, time and health always on one row */
 }
 
 .score-row {
@@ -189,9 +187,50 @@ header {
   margin-bottom: 20px;
 }
 
-#portion-slider {
+.slider-wrap {
+  position: relative;
   flex: 1;
   min-width: 0;
+  --thumb: 16px; /* width of the slider handle */
+}
+
+#portion-slider {
+  display: block;
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+}
+
+/* big 1 2 3 4 5 points on the slider bar */
+.portion-point {
+  position: absolute;
+  top: 50%;
+  left: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--position));
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000080;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  pointer-events: none; /* clicks and drags go to the slider underneath */
+}
+
+/* "0.5" is wider than one digit */
+.portion-point[data-value="50"] {
+  font-size: 9px;
+  letter-spacing: -0.5px;
+}
+
+/* the handle is sitting on this point */
+.portion-point.current {
+  background: #800000;
 }
 
 /* =================================
@@ -282,8 +321,10 @@ header {
     width: 180px;
   }
 
+  /* Phones are narrower than A4: let the scores wrap there */
   .score-container {
     gap: 10px;
+    flex-wrap: wrap;
   }
 
   .score-row {
@@ -341,8 +382,38 @@ header {
     color: #000;
   }
 
-  nav {
+  /* keep "Portion size: 100%" on paper, drop only the slider itself */
+  nav,
+  .slider-wrap {
     display: none;
+  }
+
+  /* tighter spacing so a recipe fits on one A4 sheet */
+  .portion-control {
+    margin-bottom: 0;
+  }
+
+  .ingredients-table {
+    margin: 8px 0;
+  }
+
+  h2 {
+    margin-top: 16px;
+  }
+
+  .description-container {
+    margin-top: 10px;
+  }
+
+  /* smaller photo so price, time and health fit beside it */
+  .description-container img {
+    width: 200px;
+    height: auto;
+  }
+
+  .description-container .photo-placeholder {
+    width: 200px;
+    height: 200px;
   }
 
   h1 {
@@ -368,9 +439,10 @@ header {
     page-break-after: avoid;
   }
 
-  section,
   li,
+  tr,
   .score-row,
+  .description-container,
   img {
     break-inside: avoid;
     page-break-inside: avoid;
@@ -393,5 +465,55 @@ header {
   .nutri-score span {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+  }
+}
+
+/* =================================
+   RECIPE PAGE EXTRAS
+================================= */
+
+/* Stand-in for a recipe photo that hasn't been taken yet */
+.photo-placeholder {
+  width: 250px;
+  height: 250px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #808080;
+  background: #f0f0f0;
+  color: #808080;
+  font-style: italic;
+}
+
+.tip {
+  font-style: italic;
+}
+
+footer {
+  border-top: 1px solid #808080;
+  margin-top: 35px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+@media (max-width: 690px) {
+  .photo-placeholder {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+
+/* Print overrides that must come after the rules above */
+@media print {
+  footer {
+    margin-top: 16px;
+    padding-top: 4px;
+  }
+
+  footer p {
+    margin: 4px 0;
   }
 }

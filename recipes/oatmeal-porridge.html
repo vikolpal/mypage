@@ -5,28 +5,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oatmeal Porridge</title>
+    <title>Oatmeal Porridge — mypage</title>
 
     <link rel="stylesheet" href="recipes.css">
+    <script src="../nav.js"></script>
 </head>
 
 <body>
 
-    <nav class="side-nav">
-        <a href="../index.html">Home</a>
-        <a href="recipes.html">Recipes</a>
-        <a href="../writing/writing.html">Writing</a>
-        <a href="../tutoring/tutoring.html">Tutoring</a>
-        <a href="../book-club/book-club.html">Book club</a>
-        <a href="../photographs/photographs.html">Photographs</a>
-        <a href="../elsewhere/elsewhere.html">Elsewhere</a>
-    </nav>
+    <nav class="side-nav"></nav>
 
     <header>
         <h1>Oatmeal Porridge</h1>
     </header>
 
     <main>
+
+        <!-- DESCRIPTION, SCORE AND PHOTO -->
+
         <div class="description-container">
             <section class="description">
                 <p>
@@ -40,8 +36,8 @@
                     <div class="score-container">
 
                         <div class="score-row">
-                            <span class="score-label">Price eur</span>
-                            <div class="nutri-score">
+                            <span class="score-label">Price (EUR)</span>
+                            <div class="nutri-score" role="img" aria-label="Price per portion: up to 1 euro">
                                 <span class="a active">1</span>
                                 <span class="b">2</span>
                                 <span class="c">3</span>
@@ -51,8 +47,8 @@
                         </div>
 
                         <div class="score-row">
-                            <span class="score-label">Time in min</span>
-                            <div class="nutri-score">
+                            <span class="score-label">Time (min)</span>
+                            <div class="nutri-score" role="img" aria-label="Time: about 10 minutes">
                                 <span class="a active">10</span>
                                 <span class="b">20</span>
                                 <span class="c">30</span>
@@ -63,7 +59,7 @@
 
                         <div class="score-row">
                             <span class="score-label">Health</span>
-                            <div class="nutri-score">
+                            <div class="nutri-score" role="img" aria-label="Health: A">
                                 <span class="a active">A</span>
                                 <span class="b">B</span>
                                 <span class="c">C</span>
@@ -83,6 +79,9 @@
                 height="250"
             >
         </div>
+
+
+        <!-- INGREDIENTS -->
 
         <section>
             <h2>Ingredients</h2>
@@ -110,7 +109,7 @@
                         <tr>
                             <th>Ingredient</th>
                             <th>Quantity</th>
-                            <th>Price</th>
+                            <th>Price (CZK)</th>
                             <th>kcal</th>
                             <th>Protein</th>
                             <th>Fat</th>
@@ -178,13 +177,14 @@
                             <td>Berry mix</td>
                             <td><span class="quantity" data-base="50">50</span> g</td>
                             <td><span class="price" data-base="7.2">7.20</span></td>
-                            <td><span class="kcal" data-base="28.2">28.2</span></td>
-                            <td><span class="protein" data-base="0">0</span></td>
-                            <td><span class="fat" data-base="0">0</span></td>
-                            <td><span class="carbs" data-base="0">0</span></td>
-                            <td><span class="sugars" data-base="0">0</span></td>
+                            <td><span class="kcal" data-base="23.5">23.5</span></td>
+                            <td><span class="protein" data-base="0.45">0.45</span></td>
+                            <td><span class="fat" data-base="0.1">0.1</span></td>
+                            <td><span class="carbs" data-base="3.55">3.55</span></td>
+                            <td><span class="sugars" data-base="3.55">3.55</span></td>
+                            <!-- Fibre is not stated on the packaging: counted as 0 -->
                             <td><span class="fibre" data-base="0">0</span></td>
-                            <td><span class="salt" data-base="0">0</span></td>
+                            <td><span class="salt" data-base="0.005">0.005</span></td>
                         </tr>
 
                         <tr>
@@ -219,6 +219,9 @@
             </div>
         </section>
 
+
+        <!-- STEPS -->
+
         <section>
             <h2>Steps</h2>
             <ol>
@@ -233,13 +236,19 @@
                     add the dark chocolate and any additional toppings
                     you like.
                 </li>
-
-                Tip: Keep the chocolate square whole; do not break it apart.
             </ol>
+
+            <p class="tip">
+                Tip: Keep the chocolate square whole; do not break it apart.
+            </p>
 
             <p>Enjoy your meal!</p>
         </section>
     </main>
+
+    <footer>
+        <p>Mypage — Made by Viktor</p>
+    </footer>
 
     <script src="recipe.js"></script>
 </body>

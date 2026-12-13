@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken or Fish Fillet on Potatoes with Vegetables — mypage</title>
+
+    <link rel="stylesheet" href="recipes.css">
+    <script src="../nav.js"></script>
+</head>
+
+<body>
+
+    <nav class="side-nav"></nav>
+
+    <header>
+        <h1>Chicken or Fish Fillet on Potatoes with Vegetables</h1>
+    </header>
+
+    <main>
+
+        <!-- DESCRIPTION, SCORE AND PHOTO -->
+
+        <div class="description-container">
+            <section class="description">
+                <p>
+                    ----
+                </p>
+
+                <div class="description-score">
+                    <h3>Score</h3>
+
+                    <div class="score-container">
+
+                        <div class="score-row">
+                            <span class="score-label">Price (EUR)</span>
+                            <div class="nutri-score" role="img" aria-label="Price per portion: not rated yet">
+                                <span class="a">1</span>
+                                <span class="b">2</span>
+                                <span class="c">3</span>
+                                <span class="d">4</span>
+                                <span class="e">5</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Time (min)</span>
+                            <div class="nutri-score" role="img" aria-label="Time: not rated yet">
+                                <span class="a">10</span>
+                                <span class="b">20</span>
+                                <span class="c">30</span>
+                                <span class="d">40</span>
+                                <span class="e">50</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Health</span>
+                            <div class="nutri-score" role="img" aria-label="Health: not rated yet">
+                                <span class="a">A</span>
+                                <span class="b">B</span>
+                                <span class="c">C</span>
+                                <span class="d">D</span>
+                                <span class="e">E</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <div class="photo-placeholder">Photo coming soon</div>
+        </div>
+
+
+        <!-- INGREDIENTS -->
+
+        <section>
+            <h2>Ingredients</h2>
+
+            <h3>Required</h3>
+
+            <div class="portion-control">
+                <label for="portion-slider">Portion size:</label>
+                <input type="range" id="portion-slider" min="50" max="500" value="100" step="1">
+                <span id="portion-value">100%</span>
+            </div>
+
+            <div class="table-container">
+                <table class="ingredients-table">
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Quantity</th>
+                            <th>Price (CZK)</th>
+                            <th>kcal</th>
+                            <th>Protein</th>
+                            <th>Fat</th>
+                            <th>Carbs</th>
+                            <th>Sugars</th>
+                            <th>Fibre</th>
+                            <th>Salt</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Potatoes</td>
+                            <td><span class="quantity"></span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <!-- Any vegetables you have -->
+                        <tr>
+                            <td>Mixed vegetables</td>
+                            <td><span class="quantity"></span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Water</td>
+                            <td><span class="quantity"></span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <!-- Chicken, salmon or another fish -->
+                        <tr>
+                            <td>Chicken or fish</td>
+                            <td><span class="quantity"></span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <th>Total</th>
+                            <th><span id="total-grams"></span> g</th>
+                            <th><span id="total-price"></span></th>
+                            <th><span id="total-kcal"></span></th>
+                            <th><span id="total-protein"></span></th>
+                            <th><span id="total-fat"></span></th>
+                            <th><span id="total-carbs"></span></th>
+                            <th><span id="total-sugars"></span></th>
+                            <th><span id="total-fibre"></span></th>
+                            <th><span id="total-salt"></span></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h3>Optional</h3>
+            <ul>
+                <li>----</li>
+            </ul>
+        </section>
+
+
+        <!-- STEPS -->
+
+        <section>
+            <h2>Steps</h2>
+            <ol>
+                <li>
+                    Put the potatoes into a frying pan and fry them
+                    for 3–5 minutes.
+                </li>
+                <li>
+                    Add various vegetables.
+                </li>
+                <li>
+                    Add water.
+                </li>
+                <li>
+                    Lay slices of chicken, salmon or another fish on top.
+                </li>
+                <li>
+                    Cover with a lid and let it stew until done.
+                </li>
+            </ol>
+
+            <p>Enjoy your meal!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Mypage — Made by Viktor</p>
+    </footer>
+
+    <script src="recipe.js"></script>
+
+</body>
+
+</html>

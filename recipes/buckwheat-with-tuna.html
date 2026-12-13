@@ -1,126 +1,217 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oatmeal Porridge</title>
+    <title>Buckwheat with Tuna — mypage</title>
 
-    <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="recipes.css">
+    <script src="../nav.js"></script>
 </head>
-<body>
-    <header>
-        <nav class="side-nav">
-    <a href="../index.html">Home</a>
-    <a href="recipes.html">Recipes</a>
-    <a href="../writing/writing.html">Writing</a>
-    <a href="../tutoring/tutoring.html">Tutoring</a>
-    <a href="../book-club/book-club.html">Book club</a>
-    <a href="../photographs/photographs.html">Photographs</a>
-    <a href="../elsewhere/elsewhere.html">Elsewhere</a>
-</nav>
 
-        <h1>Buckwheat with tuna</h1>
+<body>
+
+    <nav class="side-nav"></nav>
+
+    <header>
+        <h1>Buckwheat with Tuna</h1>
     </header>
 
     <main>
-        <img
-            src="../imgs/oatmeal-porridge.jpg"
-            alt="Oatmeal porridge with dark chocolate"
-            width="250"
-            height="250"
-        >
 
-        <section>
-            <h2>Description</h2>
-            <p>
-                A simple, quick and affordable oatmeal porridge
-                with cottage cheese and dark chocolate.
-            </p>
-        </section>
+        <!-- DESCRIPTION, SCORE AND PHOTO -->
+
+        <div class="description-container">
+            <section class="description">
+                <p>
+                    ----
+                </p>
+
+                <div class="description-score">
+                    <h3>Score</h3>
+
+                    <div class="score-container">
+
+                        <div class="score-row">
+                            <span class="score-label">Price (EUR)</span>
+                            <div class="nutri-score" role="img" aria-label="Price per portion: up to 1 euro">
+                                <span class="a active">1</span>
+                                <span class="b">2</span>
+                                <span class="c">3</span>
+                                <span class="d">4</span>
+                                <span class="e">5</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Time (min)</span>
+                            <div class="nutri-score" role="img" aria-label="Time: about 20 minutes">
+                                <span class="a">10</span>
+                                <span class="b active">20</span>
+                                <span class="c">30</span>
+                                <span class="d">40</span>
+                                <span class="e">50</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Health</span>
+                            <div class="nutri-score" role="img" aria-label="Health: A">
+                                <span class="a active">A</span>
+                                <span class="b">B</span>
+                                <span class="c">C</span>
+                                <span class="d">D</span>
+                                <span class="e">E</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <div class="photo-placeholder">Photo coming soon</div>
+        </div>
+
+
+        <!-- INGREDIENTS -->
 
         <section>
             <h2>Ingredients</h2>
 
             <h3>Required</h3>
-            <ul>
-                <li>50?? g buckwheat</li>
-                <li>150?? ml water</li>
-                <li>
-                    57 g Bio corn
-                <li> -----</li>
-            </ul>
 
-            <p>
-                If you weigh all your ingredients, you can avoid food waste.
-            </p>
+            <div class="portion-control">
+                <label for="portion-slider">Portion size:</label>
+                <input type="range" id="portion-slider" min="50" max="500" value="100" step="1">
+                <span id="portion-value">100%</span>
+            </div>
+
+            <div class="table-container">
+                <table class="ingredients-table">
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Quantity</th>
+                            <th>Price (CZK)</th>
+                            <th>kcal</th>
+                            <th>Protein</th>
+                            <th>Fat</th>
+                            <th>Carbs</th>
+                            <th>Sugars</th>
+                            <th>Fibre</th>
+                            <th>Salt</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- Quantities of buckwheat and water still to be checked (were marked "??") -->
+                        <tr>
+                            <td>Buckwheat</td>
+                            <td><span class="quantity" data-base="50">50</span> g</td>
+                            <td><span class="price" data-base="3">3.00</span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Water</td>
+                            <td><span class="quantity" data-base="150">150</span> g</td>
+                            <td><span class="price" data-base="0">0.00</span></td>
+                            <td><span class="kcal" data-base="0">0</span></td>
+                            <td><span class="protein" data-base="0">0</span></td>
+                            <td><span class="fat" data-base="0">0</span></td>
+                            <td><span class="carbs" data-base="0">0</span></td>
+                            <td><span class="sugars" data-base="0">0</span></td>
+                            <td><span class="fibre" data-base="0">0</span></td>
+                            <td><span class="salt" data-base="0">0</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuna</td>
+                            <td><span class="quantity"></span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Organic corn</td>
+                            <td><span class="quantity" data-base="57">57</span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <th>Total</th>
+                            <th><span id="total-grams"></span> g</th>
+                            <th><span id="total-price"></span></th>
+                            <th><span id="total-kcal"></span></th>
+                            <th><span id="total-protein"></span></th>
+                            <th><span id="total-fat"></span></th>
+                            <th><span id="total-carbs"></span></th>
+                            <th><span id="total-sugars"></span></th>
+                            <th><span id="total-fibre"></span></th>
+                            <th><span id="total-salt"></span></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
 
             <h3>Optional</h3>
             <ul>
-                <li>Nuts, fresh fruit or frozen fruit, according to your taste.</li>
+                <li>----</li>
             </ul>
         </section>
+
+
+        <!-- STEPS -->
 
         <section>
             <h2>Steps</h2>
             <ol>
                 <li>
-                    Dej do hrnce 50??g pohanky a pridej 150?? ml vody. Dej na ohen na 13 min (zelzi na odrude pohanky)
+                    Put the buckwheat and the water into a saucepan.
+                    Cook for 13 minutes (it depends on the variety of buckwheat).
                 </li>
                 <li>
-                    Remove the saucepan from the heat.
-                    Place the porridge on a plate with the cottage cheese,
-                    add the dark chocolate and any additional toppings
-                    you like.
+                    ----
                 </li>
             </ol>
+
+            <p class="tip">
+                Tip: If you weigh all your ingredients, you can avoid food waste.
+            </p>
 
             <p>Enjoy your meal!</p>
         </section>
 
-        <section>
-            <h2>Score</h2>
-
-            <p>Pohanka (50 g) : 3 kc </p>
-            <p>Voda (150 g): 0 kc</p>
-            <p>Tuna --- g  </p>
-            <p>57 g BIO kukurice</p>
-            <p><strong>Total: 15 CZK</strong></p>
-
-            <div class="score-row">
-                <span class="score-label">Price per portion in eur</span>
-                <div class="nutri-score" role="img" aria-label="Price rating: 1, cheapest">
-                    <span class="a active">1</span>
-                    <span class="b">2</span>
-                    <span class="c">3</span>
-                    <span class="d">4</span>
-                    <span class="e">5</span>
-                </div>
-            </div>
-
-            <div class="score-row">
-                <span class="score-label">Preparation time in min</span>
-                <div class="nutri-score" role="img" aria-label="Preparation time: 10 minutes">
-                    <span class="a">10</span>
-                    <span class="b active">20</span>
-                    <span class="c">30</span>
-                    <span class="d">40</span>
-                    <span class="e">50</span>
-                </div>
-            </div>
-
-            <div class="score-row">
-                <span class="score-label">Health rating</span>
-                <div class="nutri-score" role="img" aria-label="Health rating: A">
-                    <span class="a active">A</span>
-                    <span class="b">B</span>
-                    <span class="c">C</span>
-                    <span class="d">D</span>
-                    <span class="e">E</span>
-                </div>
-            </div>
-        </section>
     </main>
+
+    <footer>
+        <p>Mypage — Made by Viktor</p>
+    </footer>
+
+    <script src="recipe.js"></script>
+
 </body>
+
 </html>

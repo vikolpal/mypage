@@ -170,3 +170,64 @@ footer {
         margin: 5px;
     }
 }
+
+/* =================================
+   PRINT – A4
+================================= */
+
+@page {
+    size: A4 portrait;
+    margin: 15mm;
+}
+
+@media print {
+    html,
+    body {
+        background: #fff;
+    }
+
+    body {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+        font-size: 12pt;
+        line-height: 1.35;
+    }
+
+    nav,
+    .side-nav {
+        display: none;
+    }
+
+    h1 {
+        font-size: 24pt;
+    }
+
+    h2 {
+        font-size: 16pt;
+    }
+
+    h3 {
+        font-size: 13pt;
+    }
+
+    h1,
+    h2,
+    h3 {
+        break-after: avoid;
+    }
+
+    li,
+    img {
+        break-inside: avoid;
+    }
+
+    a,
+    a:link,
+    a:visited {
+        color: #000;
+        text-decoration: none;
+    }
+}

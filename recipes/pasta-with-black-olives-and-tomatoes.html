@@ -1,101 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oatmeal Porridge</title>
+    <title>Pasta with Black Olives and Tomatoes — mypage</title>
 
     <link rel="stylesheet" href="recipes.css">
+    <script src="../nav.js"></script>
 </head>
+
 <body>
+
+    <nav class="side-nav"></nav>
+
     <header>
-        <nav>
-            <a href="../index.html">Home</a>
-        </nav>
-        <h1>Pasta with black olives and tomatoes</h1>
+        <h1>Pasta with Black Olives and Tomatoes</h1>
     </header>
 
     <main>
-        <img src="../imgs/?????????????" alt="Pasta with black olives and tomatoes" width="250" height="250">
 
-        <section>
-            <h2>Description</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        </section>
+        <!-- DESCRIPTION, SCORE AND PHOTO -->
+
+        <div class="description-container">
+            <section class="description">
+                <p>
+                    ----
+                </p>
+
+                <div class="description-score">
+                    <h3>Score</h3>
+
+                    <div class="score-container">
+
+                        <div class="score-row">
+                            <span class="score-label">Price (EUR)</span>
+                            <div class="nutri-score" role="img" aria-label="Price per portion: up to 1 euro">
+                                <span class="a active">1</span>
+                                <span class="b">2</span>
+                                <span class="c">3</span>
+                                <span class="d">4</span>
+                                <span class="e">5</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Time (min)</span>
+                            <div class="nutri-score" role="img" aria-label="Time: about 10 minutes">
+                                <span class="a active">10</span>
+                                <span class="b">20</span>
+                                <span class="c">30</span>
+                                <span class="d">40</span>
+                                <span class="e">50</span>
+                            </div>
+                        </div>
+
+                        <div class="score-row">
+                            <span class="score-label">Health</span>
+                            <div class="nutri-score" role="img" aria-label="Health: A">
+                                <span class="a active">A</span>
+                                <span class="b">B</span>
+                                <span class="c">C</span>
+                                <span class="d">D</span>
+                                <span class="e">E</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <div class="photo-placeholder">Photo coming soon</div>
+        </div>
+
+
+        <!-- INGREDIENTS -->
 
         <section>
             <h2>Ingredients</h2>
 
-            <h3>Mandatory</h3>
-            <ul>
-                <li>100 g pasta</li>
-                <li>1 l voda</li>
-                <li>70(52) g  tunak v oleji</li>
-                <li>200(120) g Bio rajcatovy protlak/li>
-                <li>57 g olivy cerne</li>
-                <p>pokud delas vsechno s vahou tak nemas food waste</p>
-            </ul>
+            <h3>Required</h3>
 
-            <h3>Additional</h3>
+            <div class="portion-control">
+                <label for="portion-slider">Portion size:</label>
+                <input type="range" id="portion-slider" min="50" max="500" value="100" step="1">
+                <span id="portion-value">100%</span>
+            </div>
+
+            <div class="table-container">
+                <table class="ingredients-table">
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Quantity</th>
+                            <th>Price (CZK)</th>
+                            <th>kcal</th>
+                            <th>Protein</th>
+                            <th>Fat</th>
+                            <th>Carbs</th>
+                            <th>Sugars</th>
+                            <th>Fibre</th>
+                            <th>Salt</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Pasta</td>
+                            <td><span class="quantity" data-base="100">100</span> g</td>
+                            <td><span class="price" data-base="3">3.00</span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <!-- Original note: 70(52) g -->
+                        <tr>
+                            <td>Tuna in oil</td>
+                            <td><span class="quantity" data-base="70">70</span> g</td>
+                            <td><span class="price"></span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <!-- Original note: 200(120) g -->
+                        <tr>
+                            <td>Organic tomato purée</td>
+                            <td><span class="quantity" data-base="200">200</span> g</td>
+                            <td><span class="price" data-base="14">14.00</span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Black olives</td>
+                            <td><span class="quantity" data-base="57">57</span> g</td>
+                            <td><span class="price" data-base="15">15.00</span></td>
+                            <td><span class="kcal"></span></td>
+                            <td><span class="protein"></span></td>
+                            <td><span class="fat"></span></td>
+                            <td><span class="carbs"></span></td>
+                            <td><span class="sugars"></span></td>
+                            <td><span class="fibre"></span></td>
+                            <td><span class="salt"></span></td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <th>Total</th>
+                            <th><span id="total-grams"></span> g</th>
+                            <th><span id="total-price"></span></th>
+                            <th><span id="total-kcal"></span></th>
+                            <th><span id="total-protein"></span></th>
+                            <th><span id="total-fat"></span></th>
+                            <th><span id="total-carbs"></span></th>
+                            <th><span id="total-sugars"></span></th>
+                            <th><span id="total-fibre"></span></th>
+                            <th><span id="total-salt"></span></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <p>You will also need about 1 litre of water to boil the pasta.</p>
+
+            <h3>Optional</h3>
             <ul>
-                <li>citron, cesnek</li>
+                <li>Lemon</li>
+                <li>Garlic</li>
             </ul>
         </section>
+
+
+        <!-- STEPS -->
 
         <section>
             <h2>Steps</h2>
             <ol>
-                <li>Dar vodu na ohen. Az bude vrouci pridat testoviny, osolit. Varit 8 min.</li>
-                <li>Dat na rozpalenou panvicku rajcatovy protlak, pridat testoviny a trochy vody s tesovin. pockat 2 min  </li>
-                <li>Pridat tunak s olejem a olivy, zamichat a pocka 30 vterin  </li>
+                <li>
+                    Bring the water to the boil. When it is boiling, add the pasta
+                    and salt it. Cook for 8 minutes.
+                </li>
+                <li>
+                    Put the tomato purée into a hot frying pan, add the pasta and
+                    a little of the pasta water. Wait 2 minutes.
+                </li>
+                <li>
+                    Add the tuna with its oil and the olives, stir and wait
+                    30 seconds.
+                </li>
             </ol>
-            <p>Dobrou chut!</p>
+
+            <p class="tip">
+                Tip: If you weigh all your ingredients, you can avoid food waste.
+            </p>
+
+            <p>Enjoy your meal!</p>
         </section>
 
-        <section>
-            <h2>Score</h2>
-
-            <p> pasta 100g 3 kc</p>
-            <p> olivy cerne 15 kc</p>
-            <p> Rajacatovy protlak 200(120) 14 kc</p>
-            <p> tvaroh 38g 30/6=5 </p>
-            <p> SUMA 15 kc </p>
-
-
-
-            <div class="score-row">
-                <span class="score-label">max Price in eur for portion</span>
-                <div class="nutri-score" role="img" aria-label="Price: A">
-                    <span class="a active">1</span>
-                    <span class="b">2</span>
-                    <span class="c">3</span>
-                    <span class="d">4</span>
-                    <span class="e">5</span>
-                </div>
-            </div>
-
-            <div class="score-row">
-                <span class="score-label">Speed in min</span>
-                <div class="nutri-score" role="img" aria-label="Speed: A">
-                    <span class="a active">10</span>
-                    <span class="b">20</span>
-                    <span class="c">30</span>
-                    <span class="d">40</span>
-                    <span class="e">50</span>
-                </div>
-            </div>
-
-            <div class="score-row">
-                <span class="score-label">Health</span>
-                <div class="nutri-score" role="img" aria-label="Health: A">
-                    <span class="a active">A</span>
-                    <span class="b">B</span>
-                    <span class="c">C</span>
-                    <span class="d">D</span>
-                    <span class="e">E</span>
-                </div>
-            </div>
-        </section>
     </main>
+
+    <footer>
+        <p>Mypage — Made by Viktor</p>
+    </footer>
+
+    <script src="recipe.js"></script>
+
 </body>
+
 </html>
