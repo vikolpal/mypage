@@ -62,6 +62,10 @@ a:hover {
     color: #ff0000;
 }
 
+.tip {
+    font-style: italic;
+}
+
 /* =================================
    HEADER & NAVIGATION
 ================================= */
@@ -86,7 +90,9 @@ nav a {
 .side-nav {
     position: fixed;
     top: 180px;
-    left: calc(50% + 410px);
+    /* Beside the page when there's room, hugging the right edge when not,
+       so it never overflows the window. */
+    left: min(calc(50% + 410px), calc(100% - 200px));
     width: 180px;
     text-align: left;
     margin: 0;
@@ -141,7 +147,7 @@ footer {
    TABLET — NORMAL NAVIGATION
 ================================= */
 
-@media (max-width: 1150px) {
+@media (max-width: 1200px) {
     .side-nav {
         position: static;
         width: auto;

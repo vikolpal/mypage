@@ -6,6 +6,7 @@ const NAV_LINKS = [
     { label: "Writing", path: "writing/writing.html" },
     { label: "Tutoring", path: "tutoring/tutoring.html" },
     { label: "Book club", path: "book-club/book-club.html" },
+    { label: "Cycling club", path: "cycling-club/cycling-club.html" },
     { label: "Photographs", path: "photographs/photographs.html" },
     { label: "Elsewhere", path: "elsewhere/elsewhere.html" },
 ];

@@ -27,7 +27,7 @@
             <section class="description">
                 <p>
                     A simple, quick and affordable oatmeal porridge
-                    with cottage cheese and dark chocolate.
+                    with cottage cheese, dark chocolate, berries and nuts.
                 </p>
 
                 <div class="description-score">
@@ -88,6 +88,13 @@
 
             <h3>Required</h3>
 
+            <noscript>
+                <p>
+                    The portion slider and the table totals need JavaScript,
+                    which is turned off. The values below are for one portion.
+                </p>
+            </noscript>
+
             <div class="portion-control">
                 <label for="portion-slider">Portion size:</label>
 
@@ -107,16 +114,16 @@
                 <table class="ingredients-table">
                     <thead>
                         <tr>
-                            <th>Ingredient</th>
-                            <th>Quantity</th>
-                            <th>Price (CZK)</th>
-                            <th>kcal</th>
-                            <th>Protein</th>
-                            <th>Fat</th>
-                            <th>Carbs</th>
-                            <th>Sugars</th>
-                            <th>Fibre</th>
-                            <th>Salt</th>
+                            <th scope="col">Ingredient</th>
+                            <th scope="col">Quantity</th>
+                            <th scope="col">Price (CZK)</th>
+                            <th scope="col">kcal</th>
+                            <th scope="col">Protein</th>
+                            <th scope="col">Fat</th>
+                            <th scope="col">Carbs</th>
+                            <th scope="col">Sugars</th>
+                            <th scope="col">Fibre</th>
+                            <th scope="col">Salt</th>
                         </tr>
                     </thead>
 
@@ -129,7 +136,11 @@
                             <td><span class="protein" data-base="4.2">4.2</span></td>
                             <td><span class="fat" data-base="1.71">1.71</span></td>
                             <td><span class="carbs" data-base="18.6">18.6</span></td>
-                            <td><span class="sugars" data-base="0.021">0.021</span></td>
+                            <!-- TODO: check against the packaging. 0.021 g
+                                 for 30 g of oats means 0.07 g per 100 g;
+                                 oats are around 1 g per 100 g, so ~0.3 is
+                                 more likely. Remove the red once checked. -->
+                            <td style="color: red; font-weight: bold;"><span class="sugars" data-base="0.021">0.021</span></td>
                             <td><span class="fibre" data-base="4.2">4.2</span></td>
                             <td><span class="salt" data-base="0">0</span></td>
                         </tr>
@@ -203,16 +214,16 @@
 
                     <tfoot>
                         <tr>
-                            <th>Total</th>
-                            <th><span id="total-grams">295.5</span> g</th>
-                            <th><span id="total-price">22.10</span></th>
-                            <th><span id="total-kcal">350.49</span></th>
-                            <th><span id="total-protein">0</span></th>
-                            <th><span id="total-fat">0</span></th>
-                            <th><span id="total-carbs">0</span></th>
-                            <th><span id="total-sugars">0</span></th>
-                            <th><span id="total-fibre">0</span></th>
-                            <th><span id="total-salt">0</span></th>
+                            <th scope="row">Total</th>
+                            <th><span id="total-grams">320.5</span> g</th>
+                            <th><span id="total-price">27.25</span></th>
+                            <th><span id="total-kcal">495.3</span></th>
+                            <th><span id="total-protein">22.49</span></th>
+                            <th><span id="total-fat">25.60</span></th>
+                            <th><span id="total-carbs">39.54</span></th>
+                            <th><span id="total-sugars">15.45</span></th>
+                            <th><span id="total-fibre">7.18</span></th>
+                            <th><span id="total-salt">0.21</span></th>
                         </tr>
                     </tfoot>
                 </table>

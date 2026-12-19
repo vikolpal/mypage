@@ -1,0 +1,102 @@
+
+/* =================================
+   PHOTOGRAPHS PAGE
+================================= */
+
+.photo-intro p {
+    margin: 12px 0;
+}
+
+/* Gallery: as many cards per row as fit. */
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.photo-gallery-empty {
+    grid-column: 1 / -1;
+    font-style: italic;
+    text-align: center;
+    padding: 25px 0;
+}
+
+/* One photo, styled like a physical print on the page. */
+
+.photo-card {
+    border: 3px ridge #808080;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+}
+
+.photo-card a.photo-preview {
+    display: block;
+    line-height: 0;
+}
+
+.photo-card img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #404040;
+    background: #fff;
+    padding: 6px;
+}
+
+.photo-card h3 {
+    margin: 10px 0 2px 0;
+}
+
+.photo-meta {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #404040;
+    margin: 0 0 10px 0;
+}
+
+/* Print sizes and prices. */
+
+.photo-sizes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.photo-sizes li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    border-top: 1px dotted #808080;
+    padding: 5px 0;
+    margin: 0;
+}
+
+.photo-sizes li:first-child {
+    border-top: 1px solid #808080;
+}
+
+.photo-size {
+    font-weight: bold;
+}
+
+.photo-price {
+    margin-left: auto;
+}
+
+.photo-order {
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+/* =================================
+   PRINT
+================================= */
+
+@media print {
+    .photo-card {
+        break-inside: avoid;
+    }
+}
