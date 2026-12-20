@@ -7,6 +7,7 @@
     <title>Book Club — mypage</title>
 
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="book-club.css">
 
     <script src="../nav.js"></script>
 </head>
@@ -27,75 +28,141 @@
             <h2>About</h2>
 
             <p>
-                I'm starting a small book club in Prague. The idea is simple:
-                a few people read one short text, we meet once in a while,
-                and we talk about it over coffee. No preparation, no fees,
-                no obligation to be clever — just reading and conversation.
-            </p>
+                ------
 
             <p>
-                I mostly want to read short essays and classic texts that
-                people always mention but rarely actually read. One text at
-                a time, so anyone with a job or a degree to finish can keep up.
+                ------
             </p>
         </section>
 
-        <!-- FIRST MEETING -->
+        <!-- 2027 SHELF -->
 
         <section>
-            <h2>First Meeting</h2>
+            <h2>2027</h2>
 
-            <p>
-                Our first meeting will take place in Prague on
-                Sunday, 14 March 2027.
-            </p>
+            <div class="shelf">
 
-            <p>
-                <!-- TODO: fill in the real time and place -->
-                Time: [time]
-                <br>
-                Place: [café / place, district]
-            </p>
+                <!-- WINTER -->
 
-            <p>
-                <!-- TODO: describe what will actually happen -->
-                We will introduce ourselves, talk about the text below,
-                and decide together what to read next.
-            </p>
-        </section>
+                <section class="book season-winter">
+                    <span class="book-tab">
+                        Winter
+                        <span class="book-where">Lisbon, 27 February</span>
+                    </span>
 
-        <!-- FIRST READING -->
+                    <img
+                        class="shelf-cover frame"
+                        src="imgs/old-man-and-the-sea.jpg"
+                        alt="Book cover: The Old Man and the Sea"
+                    >
 
-        <section>
-            <h2>First Reading</h2>
+                    <div class="book-details">
+                        <p>
+                            Our first meeting will take place in Lisbon on
+                            Saturday, 27 February 2027.
+                        </p>
 
-            <h3>On Truth and Lies in a Nonmoral Sense</h3>
+                        <p>
+                            <!-- TODO: fill in the real time and place -->
+                            Time: [time]
+                            <br>
+                            Place: [café / place, district]
+                        </p>
 
-            <p>
-                Friedrich Nietzsche, 1873
-            </p>
+                        <h4>The Old Man and the Sea</h4>
 
-            <p>
-                A short essay Nietzsche never published. In it he asks what
-                a "truth" actually is, and answers with his famous image:
-                truths are "a mobile army of metaphors, metonyms, and
-                anthropomorphisms" — illusions we have agreed to stop
-                noticing. Intelligence, he argues, began not as a search for
-                truth but as a way of pretending, and our whole language is
-                built on forgotten metaphors.
-            </p>
+                        <p>
+                            Ernest Hemingway
+                        </p>
+                    </div>
+                </section>
 
-            <p>
-                It is about ten pages long, free to read, and a good test of
-                whether philosophy hurts as much as people say. You can read
-                the full text on the
-                <a href="https://archive.org/details/NietzscheTruthLiesInANonmoralSense1873">Internet Archive</a>.
-            </p>
+                <!-- SPRING -->
 
-            <p class="tip">
-                Tip: it is short, but dense — read it twice. The second
-                reading is where the fun starts.
-            </p>
+                <section class="book season-spring">
+                    <span class="book-tab">
+                        Spring
+                        <span class="book-where">Prague, 18 April</span>
+                    </span>
+
+                    <img
+                        class="shelf-cover frame"
+                        src="imgs/a-world-appears.jpg"
+                        alt="Book cover: A World Appears"
+                    >
+
+                    <div class="book-details">
+                        <p>
+                            Our first meeting will take place in Prague on
+                            Sunday, 18 April 2027.
+                        </p>
+
+                        <p>
+                            <!-- TODO: fill in the real time and place -->
+                            Time: [time]
+                            <br>
+                            Place: [café / place, district]
+                        </p>
+
+                        <p>
+                            Capacity: 5/6
+                        </p>
+
+                        <h4>A World Appears: A Journey into Consciousness</h4>
+
+                        <p>
+                            Michael Pollan
+                        </p>
+
+                        <p>
+                            <!-- TODO: write a short description of the book -->
+                            A journey into the question of what consciousness is
+                            and how the world appears to a mind.
+                        </p>
+
+                        <p>
+                            <!-- TODO: describe what will actually happen -->
+                            We will introduce ourselves, talk about the book,
+                            and decide together what to read next.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- SUMMER -->
+
+                <section class="book season-summer">
+                    <span class="book-tab">Summer</span>
+
+                    <div class="frame frame-placeholder">
+                        No book yet
+                    </div>
+
+                    <div class="book-details">
+                        <p>
+                            Book and date to be decided.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- AUTUMN -->
+
+                <section class="book season-autumn">
+                    <span class="book-tab">Autumn</span>
+
+                    <div class="frame frame-placeholder">
+                        No book yet
+                    </div>
+
+                    <div class="book-details">
+                        <p>
+                            Book and date to be decided.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="shelf-details"></div>
         </section>
 
         <!-- JOIN -->
@@ -106,8 +173,7 @@
             <p>
                 <!-- TODO: add a real way to reach you, e.g. an email address -->
                 Want to come? Write me at [your email] and I will send you
-                the details. Beginners, students and people who "don't
-                usually read philosophy" are exactly who this is for.
+                the details. ------
             </p>
         </section>
 
@@ -116,6 +182,8 @@
     <footer>
         <p>Mypage — Made by Viktor</p>
     </footer>
+
+    <script src="book-club.js"></script>
 
 </body>
 

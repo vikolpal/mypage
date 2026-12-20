@@ -1,0 +1,171 @@
+/* =================================
+   BOOK CLUB – SEASONS
+================================= */
+
+/* Four seasons in a row; clicking one shows its details below. */
+
+.shelf {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    align-items: start;
+    justify-items: center;
+    margin-top: 26px;
+}
+
+/* One season. */
+
+.book {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.book:hover {
+    transform: translateY(-4px);
+}
+
+.book.selected {
+    outline: 3px solid #800000;
+    outline-offset: 3px;
+}
+
+/* The season name, just above the photo, with the city
+   and date next to it. */
+
+.book-tab {
+    display: block;
+    text-align: center;
+    font-size: 0.9em;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.book-where {
+    display: block;
+    font-size: 0.78em;
+    letter-spacing: normal;
+    color: #404040;
+}
+
+/* A real cover (Spring), at its original proportions. */
+
+.shelf-cover {
+    display: block;
+    height: 200px;
+    width: auto;
+    border: 1px solid #808080;
+}
+
+/* Seasons without a book yet: an empty placeholder. */
+
+.frame-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 132px;
+    padding: 8px;
+    text-align: center;
+    font-style: italic;
+    font-size: 0.8em;
+    color: #404040;
+}
+
+/* Details are kept inside each item in the HTML, but never shown
+   there – JS moves them into the .shelf-details panel below,
+   where they are shown. */
+
+.book .book-details {
+    display: none;
+}
+
+.shelf-details .book-details {
+    display: block;
+}
+
+/* Details of the selected season, shown under the row. */
+
+.shelf-details {
+    display: none;
+    border: 1px solid #808080;
+    background: #fff;
+    padding: 5px 15px 10px 15px;
+    margin-top: 14px;
+}
+
+.shelf-details:target,
+.shelf-details.has-content {
+    display: block;
+}
+
+.shelf-details img.book-cover {
+    float: left;
+    width: 110px;
+    height: auto;
+    margin: 4px 12px 8px 0;
+    border: 1px solid #404040;
+}
+
+.shelf-details h4 {
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.shelf-details::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Season colours – the name above and the empty placeholder
+   get the season's shade. */
+
+.season-winter .book-tab {
+    color: #2f6690;
+}
+
+.season-winter .frame-placeholder {
+    background: #d6e6f2;
+}
+
+.season-spring .book-tab {
+    color: #038141;
+}
+
+.season-summer .book-tab {
+    color: #b8860b;
+}
+
+.season-summer .frame-placeholder {
+    background: #f7ecc4;
+}
+
+.season-autumn .book-tab {
+    color: #cc5500;
+}
+
+.season-autumn .frame-placeholder {
+    background: #f2ddc9;
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 690px) {
+    .shelf {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .shelf-cover {
+        height: 150px;
+    }
+
+    .frame-placeholder {
+        height: 150px;
+        width: 99px;
+    }
+}

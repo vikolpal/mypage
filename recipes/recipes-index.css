@@ -1,0 +1,71 @@
+
+/* =================================
+   RECIPES FRONT PAGE ONLY
+   (recipe pages use recipes.css, untouched)
+================================= */
+
+/* Card grid for the recipe list. */
+
+ul.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.recipe-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #808080;
+    padding: 12px;
+    text-decoration: none;
+    background: #fff;
+}
+
+.recipe-card:hover {
+    border-color: #000;
+}
+
+.recipe-card img,
+.recipe-card .photo-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    margin: 0 0 10px 0;
+    object-fit: cover;
+    border: 1px solid #404040;
+    background: #fff;
+}
+
+/* Override the big placeholder from recipes.css inside cards */
+.recipe-card .photo-placeholder {
+    width: 100%;
+    height: auto;
+}
+
+.recipe-card h3 {
+    margin: 0 0 4px 0;
+}
+
+.recipe-card p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #404040;
+}
+
+@media (max-width: 690px) {
+    ul.recipe-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .recipe-card {
+        padding: 8px;
+    }
+
+    .recipe-card p {
+        display: none;
+    }
+}
